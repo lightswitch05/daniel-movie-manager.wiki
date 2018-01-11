@@ -1,0 +1,1 @@
+![Movies database table design](https://github.com/lightswitch05/daniel-movie-manager/raw/master/movie-api/docs/database.png)
