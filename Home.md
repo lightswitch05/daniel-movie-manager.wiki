@@ -1,1 +1,1 @@
-Welcome to the daniel-movie-manager wiki!
+[Database Design](Database)
